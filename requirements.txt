@@ -1,0 +1,7 @@
+Flask
+youtube-transcript-api
+sumy
+nltk
+beautifulsoup4
+requests
+numpy
